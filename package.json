@@ -1,0 +1,31 @@
+{
+  "name": "merx-server",
+  "version": "1.0.0",
+  "description": "Merxpress Express server",
+  "keywords": [
+    "Express",
+    "Server",
+    "Nodejs"
+  ],
+  "license": "MIT",
+  "author": "MichaelOnyoin",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "npm test"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.1.4",
+    "@langchain/google-genai": "^2.0.4",
+    "@langchain/langgraph": "^1.0.4",
+    "@langchain/langgraph-checkpoint-postgres": "^1.0.0",
+    "@langchain/openai": "^1.1.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "path": "^0.12.7",
+    "pg": "^8.16.3",
+    "zod": "^4.1.13"
+  }
+}
